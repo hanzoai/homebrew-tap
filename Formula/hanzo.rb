@@ -1,28 +1,28 @@
 class Hanzo < Formula
   desc "AI coding agent and CLI for every Hanzo Cloud product"
   homepage "https://github.com/hanzoai/cli"
-  version "8.5.1477"
+  version "8.5.1478"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
       url "https://github.com/hanzoai/cli/releases/download/v#{version}/hanzo-darwin-arm64.tar.gz"
-      sha256 "4fa6561d8da875d5412fd56e7458226e8697aaaeaeba0419aa2ecafd4508f4b3"
+      sha256 "88e28dc79b755abf0c76d20331574f88c1af9dcfdfa42f4ec3802ed4ab3e08c7"
     end
     on_intel do
       url "https://github.com/hanzoai/cli/releases/download/v#{version}/hanzo-darwin-amd64.tar.gz"
-      sha256 "72c0f58960fb0f313533102491bcd315c886ec9b06543225d6c8a8663f04644d"
+      sha256 "7c7895c6deeb76b2a240a3298fc3f0695e3cde79109fac05e8ec527b83764d33"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/hanzoai/cli/releases/download/v#{version}/hanzo-linux-arm64.tar.gz"
-      sha256 "dd3286b8ecd8e8d6b631c70cf44a3120aec930fb65fc490826d7ec1e097e1640"
+      sha256 "7736673e7db4303abb81f6cd64a9d8c451ad516a81994fbbb73a227967d0e3a7"
     end
     on_intel do
       url "https://github.com/hanzoai/cli/releases/download/v#{version}/hanzo-linux-amd64.tar.gz"
-      sha256 "cc3d5d65876817de4bfe08900889c60bd788ef2f1ff2c1e66b57b07348407185"
+      sha256 "15ed01bca9d10997bf30e55c62ca674d137e4222af723f35ba1a24fea2bb1fd8"
     end
   end
 
